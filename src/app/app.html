@@ -1,0 +1,9 @@
+<!-- <h1>Hello world</h1> -->
+ <h1>Click Here {{count}} count</h1>
+<button (click)="saveMe()">Click Me</button>
+<h1>{{title}}</h1>
+<h1 [innerText]="title"></h1>
+<p [textContent]="user?.name"></p>
+<input type="text" [(ngModel)]="title"><br><br><br>
+<img [src]="" alt="This is a {{title}}"><br><br><br>
+<img [src]="imageUrl" [alt]="imgAlt"><br><br><br>
